@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This repository has moved to [EverMind-AI/EverOS/tree/main/plugins/mcp](https://github.com/EverMind-AI/EverOS/tree/main/plugins/mcp).**
+>
+> The official `everos-mcp` server (PyPI [`everos-mcp`](https://pypi.org/project/everos-mcp/)) is now maintained and released from the `EverMind-AI/EverOS` monorepo. Please open new issues and pull requests in [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS/issues). This repository is kept read-only for historical links and existing releases.
+
 <div align="center" id="readme-top">
 
 ![EverOS banner](https://github.com/user-attachments/assets/8e217d39-5d15-4c6c-9b54-3e83add4e0f2)
